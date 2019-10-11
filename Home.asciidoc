@@ -1,0 +1,3 @@
+= The Foo Wiki
+
+Welcome to the foo Asciidoc wiki!
